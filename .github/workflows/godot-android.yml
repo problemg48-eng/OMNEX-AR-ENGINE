@@ -58,7 +58,7 @@ jobs:
           set -euo pipefail
           mkdir -p godot/build
           godot_bin="$HOME/godot-bin/Godot_v4.4.1-stable_linux.x86_64"
-          "$godot_bin" --headless --path godot --export-debug 'Android' godot/build/omnex-lightfront-debug.apk 2>&1 | tee /tmp/godot-export.log
+          "$godot_bin" --headless --path godot --export-debug 'Android' "$PWD/godot/build/omnex-lightfront-debug.apk" 2>&1 | tee /tmp/godot-export.log
           test -s godot/build/omnex-lightfront-debug.apk
           ls -lh godot/build/omnex-lightfront-debug.apk
           sha256sum godot/build/omnex-lightfront-debug.apk | tee godot/build/SHA256SUMS
