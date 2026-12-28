@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="holo_bg">#FF05060A</color>
+    <color name="holo_cyan">#FF22D3EE</color>
+    <color name="holo_magenta">#FFFF3D9A</color>
+    <color name="holo_text">#FFE6F1FF</color>
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LightWars" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/holo_bg</item>
+        <item name="android:colorBackground">@color/holo_bg</item>
+        <item name="android:statusBarColor">@color/holo_bg</item>
+        <item name="android:navigationBarColor">@color/holo_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="colorAccent">@color/holo_cyan</item>
+        <item name="android:textColorPrimary">@color/holo_text</item>
+    </style>
+</resources>
