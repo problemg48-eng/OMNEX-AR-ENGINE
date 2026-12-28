@@ -4,6 +4,16 @@ Android AR laser-tag prototype built on Camera2 and OpenGL ES 2.0. The app has a
 minimum. Google ARCore is optional; unsupported devices use the independent OMNEX marker +
 sensor backend, and a sensor/joystick arena remains available when marker vision is absent.
 
+## Godot game build: OMNEX AR: LIGHTFRONT
+
+The `godot/` directory contains a standalone Godot 4.4 mobile-first 3D sci-fi arena game built
+with procedural geometry, materials, lighting, first-person shooting, waves, score, touch controls,
+and a HUD. It has no downloaded assets and no runtime network requirement. Open
+`godot/project.godot` in Godot 4.4+ to play, or run `.github/workflows/godot-android.yml` to
+export `omnex-lightfront-debug.apk` for Android (arm64-v8a). This Godot build is currently a
+standalone 3D arena game; the ARCore/camera tracking implementation remains in the native
+Android project below.
+
 ## Tracking tiers
 
 | Tier | Pose source | Positional claim |
