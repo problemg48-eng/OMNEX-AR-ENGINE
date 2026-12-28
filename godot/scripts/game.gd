@@ -351,13 +351,14 @@ func _spawn_enemy() -> void:
 	enemies.append(drone)
 
 func _update_enemies(delta: float) -> void:
-	for drone in enemies.duplicate():
+	for index in range(enemies.size() - 1, -1, -1):
+		var drone: Node3D = enemies[index]
 		if not is_instance_valid(drone):
-			enemies.erase(drone)
+			enemies.remove_at(index)
 			continue
-		var toward := player.global_position - drone.global_position
-		toward.y = 0
-		var distance := toward.length()
+		var toward: Vector3 = player.global_position - drone.global_position
+		toward.y = 0.0
+		var distance: float = toward.length()
 		if distance > 2.2:
 			drone.velocity = toward.normalized() * (2.1 + float(wave) * 0.08)
 			drone.move_and_slide()
