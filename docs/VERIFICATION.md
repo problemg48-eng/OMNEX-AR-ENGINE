@@ -55,3 +55,22 @@ audit of 30 repositories; the wider repository comparison is therefore a shortli
    exercised the API 30 handset's main activity launch.
 6. Confirm production signing, license bundle, and release distribution metadata.
 
+
+## Godot Lightfront build — 2026-12-28
+
+- Project: `godot/project.godot` (Godot 4.4.1, GL Compatibility, arm64-v8a, touch HUD and
+  procedural 3D arena).
+- CI: GitHub Actions run `52280998139` passed headless import/run validation and exported
+  `godot/build/omnex-lightfront-debug.apk`.
+- APK SHA-256: `c3fb66256c9106af7a10142d78a44509bd70ed8963e92c3b38b87b53430b8d53`.
+- APK metadata (`aapt2 dump badging`): package `dev.omnex.lightfront`, versionName `1.0.0`,
+  launchable activity `com.godot.game.GodotApp`, minSdk 21, targetSdk 34, native ABI
+  `arm64-v8a`, only permission `android.permission.VIBRATE`.
+- Local delivery copy: `dist/omnex-lightfront-debug.apk` (git-ignored, same SHA-256).
+- Device install not completed in this session: the previously paired ADB endpoint
+  `192.168.0.106:43361` stopped accepting connections before installation (device no longer
+  listed by `adb devices`). The CI run and APK structure checks are verified; on-device launch
+  and touch-control testing of the Godot build remain pending.
+- Scope note: the Godot build is a standalone first-person 3D arena wave shooter using
+  procedural geometry/materials, not an ARCore camera-plane implementation. The existing
+  Android/ARCore/marker source under `app/` remains separate.
